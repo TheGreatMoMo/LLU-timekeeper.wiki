@@ -15,11 +15,11 @@ $VarTotalHRsReq = 8
 $VarSumHrsMon = IE Object Name for the bottom row on the Monday Column ![](https://imgur.com/sRJ485a)
 https://imgur.com/sRJ485a
 
-$VarBreakFixMon = IE Object Name for the Break/Fix standby row for Monday column
+$VarBreakFixMon = IE Object Name for the Break/Fix standby row for Monday column ![](https://imgur.com/INwwNIN) https://imgur.com/INwwNIN And ![](https://imgur.com/mzzLR9v)https://imgur.com/mzzLR9v
 
 **$VarReconcile = SetIEObjectTagName($oIE, "($VarTotalHRsReq - $VarBreakFixSun)")**
 
-this is where i get stuck since I am currently unable to get the IEObjectTagID/Name of those Span variables that need to be edited in the table linked above.
+this is where I get stuck since I am currently unable to get the IEObjectTagID/Name of those Span variables that need to be edited in the table linked above.
 
 
 
