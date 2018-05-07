@@ -12,9 +12,10 @@ $oIE = _IECreate ("URL")
 
 $VarTotalHRsReq = 8
 
-$VarSumHrsSun = IE Obect Name for the bottom row on the Sunday Column
+$VarSumHrsMon = IE Object Name for the bottom row on the Monday Column ![](https://imgur.com/sRJ485a)
+https://imgur.com/sRJ485a
 
-$VarBreakFixSun = IE Object Name for the Break/Fix standby row for sunday column
+$VarBreakFixMon = IE Object Name for the Break/Fix standby row for Monday column
 
 **$VarReconcile = SetIEObjectTagName($oIE, "($VarTotalHRsReq - $VarBreakFixSun)")**
 
